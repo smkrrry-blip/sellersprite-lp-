@@ -13,7 +13,7 @@
   gtag('config', 'G-FGG22JG6JB');
 </script>
 <title>セラースプライト、月いくらかかる？正直に全部見せます</title>
-<meta name="description" content="セラースプライトの月額は13,998円。割引コード「CJ9852」を入力すると30%OFFの9,799円になります。年間プランは139,998円→97,999円。各プランの料金一覧と、どれを選べばいいかを解説します。">
+<meta name="description" content="セラースプライトの月額は13,998円。割引コード「CJ9852」を入力すると30%OFFの9,799円になります。年間プランは139,998円→117,603円。各プランの料金一覧と、どれを選べばいいかを解説します。">
 <link rel="canonical" href="https://sellersprite.blog/ryoukin.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="セラースプライト、月いくらかかる？正直に全部見せます">
@@ -58,7 +58,7 @@
       "name": "月払いと年払い、どちらがお得ですか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "年払いの方が月あたりの単価は安くなります。ただし、まずは月払いで1ヶ月試してから年払いに切り替えるのが安全です。"
+        "text": "割引コードCJ9852を使うと、月払い12ヶ月分（¥117,588）と年払い（¥117,603）はほぼ同額です。いつでも止められる月払いから始めるのが安全です。"
       }
     },
     {
@@ -531,20 +531,20 @@ footer{background:#0f0f0f;color:#444;text-align:center;padding:20px;font-size:12
         <tr>
           <td>スタンダード（年払い）</td>
           <td><span class="price-orig">¥139,998/年</span></td>
-          <td class="col-discount">¥97,999/年</td>
-          <td class="col-save">約¥42,000/年</td>
+          <td class="col-discount">¥117,603/年</td>
+          <td class="col-save">約¥22,400/年</td>
         </tr>
         <tr>
           <td>アドバンス（年払い）</td>
           <td><span class="price-orig">¥269,831/年</span></td>
-          <td class="col-discount">¥188,882/年</td>
-          <td class="col-save">約¥80,900/年</td>
+          <td class="col-discount">¥226,667/年</td>
+          <td class="col-save">約¥43,200/年</td>
         </tr>
         <tr>
           <td>VIP（年払い）</td>
           <td><span class="price-orig">¥339,998/年</span></td>
-          <td class="col-discount">¥237,999/年</td>
-          <td class="col-save">約¥102,000/年</td>
+          <td class="col-discount">¥285,609/年</td>
+          <td class="col-save">約¥54,400/年</td>
         </tr>
       </tbody>
     </table>
@@ -593,7 +593,7 @@ footer{background:#0f0f0f;color:#444;text-align:center;padding:20px;font-size:12
           <span>月払いと年払い、どちらがお得ですか？</span>
           <span class="faq-icon">＋</span>
         </button>
-        <div class="faq-a"><p class="faq-a-inner">年払いの方が月あたりの単価は安くなります。ただし、まずは月払いで1ヶ月試してから年払いに切り替えるのが安全です。</p></div>
+        <div class="faq-a"><p class="faq-a-inner">割引コードCJ9852を使うと、月払い12ヶ月分（¥117,588）と年払い（¥117,603）はほぼ同額です。いつでも止められる月払いから始めるのが安全です。</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false">
@@ -808,9 +808,9 @@ function diagCalc(){
   var score=s+c+t+g;
   var plan,price,why;
   if(score<=1 && s===0){plan='スタンダード（月単位）';price='¥9,799/月（30%OFF後）';why='まずは月単位で試すのが安全。合わなければ翌月やめられます。';}
-  else if(score<=3){plan='スタンダード（年単位）';price='¥97,999/年（30%OFF後）';why='月商10〜30万円クラスなら年払いの方が総額で得。継続前提ならこちら。';}
-  else if(score<=5){plan='アドバンス（年単位）';price='¥188,882/年（30%OFF後）';why='複数カテゴリ・チーム運用が視野に入るなら、モニタリング件数に余裕があるアドバンスが安心。';}
-  else {plan='VIP（年単位）';price='¥237,999/年（30%OFF後）';why='月商100万円超・チーム運用規模なら、上限の高いVIPでないとすぐ機能制限に当たります。';}
+  else if(score<=3){plan='スタンダード（年単位）';price='¥117,603/年（30%OFF後）';why='月払い12ヶ月分とほぼ同額で、子アカウントを3つ使えます。継続前提ならこちら。';}
+  else if(score<=5){plan='アドバンス（年単位）';price='¥226,667/年（30%OFF後）';why='複数カテゴリ・チーム運用が視野に入るなら、モニタリング件数に余裕があるアドバンスが安心。';}
+  else {plan='VIP（年単位）';price='¥285,609/年（30%OFF後）';why='月商100万円超・チーム運用規模なら、上限の高いVIPでないとすぐ機能制限に当たります。';}
   document.getElementById('drPlan').textContent=plan;
   document.getElementById('drPrice').textContent=price;
   document.getElementById('drWhy').textContent=why;
