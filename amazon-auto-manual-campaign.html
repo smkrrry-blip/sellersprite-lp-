@@ -460,9 +460,9 @@ document.getElementById('exitModal').addEventListener('click', function(e) {
       else if(a.closest && a.closest('.announce-bar')) loc = 'announce';
       else if(a.closest && a.closest('.sticky-bar'))   loc = 'sticky';
       // ① UTMパラメータ付与
-      var base = a.href.split('?')[0];
+      var base = a.href.split('?')[0]; var cb = (a.href.match(/[?&]callback=([^&#]*)/) || [])[1]; base += '?' + (cb ? 'callback=' + cb + '&' : '');
       a.href = base
-        + '?utm_source=sellersprite-blog'
+        + 'utm_source=sellersprite-blog'
         + '&utm_medium=lp'
         + '&utm_campaign=cj9852'
         + '&utm_content=' + encodeURIComponent(slug)

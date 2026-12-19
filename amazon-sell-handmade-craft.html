@@ -311,8 +311,8 @@ function exitCopyFn(btn){navigator.clipboard.writeText('CJ9852').then(function()
       else if(cls.indexOf('cta-main')>-1) loc = 'cta';
       else if(cls.indexOf('nav-cta')>-1) loc = 'nav';
       else if(a.closest && a.closest('.announce-bar')) loc = 'announce';
-      var base = a.href.split('?')[0];
-      a.href = base + '?utm_source=sellersprite-blog&utm_medium=lp&utm_campaign=cj9852&utm_content=' + encodeURIComponent(slug) + '&utm_term=' + loc;
+      var base = a.href.split('?')[0]; var cb = (a.href.match(/[?&]callback=([^&#]*)/) || [])[1]; base += '?' + (cb ? 'callback=' + cb + '&' : '');
+      a.href = base + 'utm_source=sellersprite-blog&utm_medium=lp&utm_campaign=cj9852&utm_content=' + encodeURIComponent(slug) + '&utm_term=' + loc;
     });
   } catch(e) {}
 })();

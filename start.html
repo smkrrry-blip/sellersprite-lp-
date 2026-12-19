@@ -507,9 +507,9 @@ function closeExitPopup(){
       else if(cls.indexOf('modal-cta')>-1)loc = 'modal';
       else if(cls.indexOf('step-cta')>-1) loc = 'step';
       else if(a.closest && a.closest('#sticky-cta')) loc = 'sticky';
-      var base = a.href.split('?')[0];
+      var base = a.href.split('?')[0]; var cb = (a.href.match(/[?&]callback=([^&#]*)/) || [])[1]; base += '?' + (cb ? 'callback=' + cb + '&' : '');
       a.href = base
-        + '?utm_source=sellersprite-blog'
+        + 'utm_source=sellersprite-blog'
         + '&utm_medium=lp'
         + '&utm_campaign=cj9852'
         + '&utm_content=' + encodeURIComponent(slug)
