@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-22T07:00:12",
+  "generated_at": "2026-12-23T07:00:34",
   "gsc_status": "ok",
   "ga4_status": "ok",
   "date_range": {
-    "start": "2026-11-20",
-    "end": "2026-12-19"
+    "start": "2026-11-21",
+    "end": "2026-12-20"
   },
   "summary": {
-    "total_pv": 383,
-    "total_impressions": 1429,
+    "total_pv": 386,
+    "total_impressions": 1445,
     "total_clicks": 10,
     "total_copies": 0,
     "total_cta": 0,
@@ -16,7 +16,7 @@
     "total_cta_jp": 0,
     "total_ai_sessions": 0,
     "total_earner_pages": 0,
-    "avg_ctr": 0.006998,
+    "avg_ctr": 0.00692,
     "avg_cvr": 0.0
   },
   "targets": {
@@ -26,60 +26,60 @@
         "path": "/amazon-variation-listing.html",
         "clicks": 1,
         "impressions": 81,
-        "position": 22.74,
+        "position": 22.96,
         "ctr": 0.012346,
         "jp_clicks": 0,
-        "jp_impressions": 74,
+        "jp_impressions": 75,
         "top_query": "amazon バリエーション",
-        "top_query_position": 17.6,
+        "top_query_position": 18.0,
         "jp_query_count": 6
       },
       {
         "path": "/amazon-feedback.html",
         "clicks": 0,
-        "impressions": 64,
-        "position": 13.48,
+        "impressions": 70,
+        "position": 13.34,
         "ctr": 0,
         "jp_clicks": 0,
-        "jp_impressions": 42,
+        "jp_impressions": 46,
         "top_query": "amazon フィードバックとは",
-        "top_query_position": 9.1,
+        "top_query_position": 9.3,
         "jp_query_count": 5
+      },
+      {
+        "path": "/keyword-volume.html",
+        "clicks": 0,
+        "impressions": 52,
+        "position": 10.33,
+        "ctr": 0,
+        "jp_clicks": 0,
+        "jp_impressions": 41,
+        "top_query": "検索vol",
+        "top_query_position": 6.3,
+        "jp_query_count": 7
       },
       {
         "path": "/amazon-jp-logistics-strategy.html",
         "clicks": 0,
         "impressions": 52,
-        "position": 10.13,
+        "position": 10.38,
         "ctr": 0,
         "jp_clicks": 0,
-        "jp_impressions": 39,
+        "jp_impressions": 38,
         "top_query": "mfn アマゾン",
-        "top_query_position": 10.6,
+        "top_query_position": 10.9,
         "jp_query_count": 3
-      },
-      {
-        "path": "/keyword-volume.html",
-        "clicks": 0,
-        "impressions": 45,
-        "position": 10.76,
-        "ctr": 0,
-        "jp_clicks": 0,
-        "jp_impressions": 34,
-        "top_query": "検索vol",
-        "top_query_position": 5.8,
-        "jp_query_count": 6
       }
     ],
     "near_miss": [
       {
         "path": "/amazon-sourcing.html",
         "clicks": 2,
-        "impressions": 91,
-        "position": 26.49,
-        "ctr": 0.021978,
+        "impressions": 86,
+        "position": 26.66,
+        "ctr": 0.023256,
         "jp_clicks": 2,
-        "jp_impressions": 55,
+        "jp_impressions": 52,
         "top_query": "アマゾン 激安仕入れルート",
         "top_query_position": 9.4,
         "jp_query_count": 10
@@ -89,18 +89,18 @@
   "rows": [
     {
       "path": "/",
-      "pv": 117,
-      "sessions": 117,
-      "users": 117,
+      "pv": 121,
+      "sessions": 121,
+      "users": 121,
       "copies": 0,
       "cta": 0,
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0.0,
-      "impressions": 3,
+      "impressions": 4,
       "clicks": 0,
       "ctr": 0,
-      "position": 41
+      "position": 33.5
     },
     {
       "path": "/2023/12/19/amazon成功のカギ！セラースプライト活用完全ガイド/",
@@ -202,10 +202,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0,
-      "impressions": 2,
+      "impressions": 1,
       "clicks": 0,
       "ctr": 0,
-      "position": 10.5
+      "position": 20
     },
     {
       "path": "/2024/06/17/セラースプライトが高い？割引で賢く節約する方-2/",
@@ -232,10 +232,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0,
-      "impressions": 47,
+      "impressions": 48,
       "clicks": 0,
       "ctr": 0,
-      "position": 8.85
+      "position": 8.92
     },
     {
       "path": "/2024/07/01/セラースプライトをお得に使う割引コード-31/",
@@ -352,10 +352,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0.0,
-      "impressions": 4,
+      "impressions": 5,
       "clicks": 1,
-      "ctr": 0.25,
-      "position": 7.75
+      "ctr": 0.2,
+      "position": 7.8
     },
     {
       "path": "/amazon-accounting.html",
@@ -367,10 +367,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0.0,
-      "impressions": 33,
+      "impressions": 37,
       "clicks": 0,
       "ctr": 0,
-      "position": 17.67
+      "position": 16.7
     },
     {
       "path": "/amazon-aplus-content.html",
@@ -442,10 +442,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0.0,
-      "impressions": 22,
+      "impressions": 23,
       "clicks": 0,
       "ctr": 0,
-      "position": 74.59
+      "position": 74.35
     },
     {
       "path": "/amazon-brand-store-design.html",
@@ -547,10 +547,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0.0,
-      "impressions": 22,
+      "impressions": 21,
       "clicks": 0,
       "ctr": 0,
-      "position": 7.55
+      "position": 7.57
     },
     {
       "path": "/amazon-chatgpt-seller.html",
@@ -577,10 +577,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0.0,
-      "impressions": 23,
+      "impressions": 26,
       "clicks": 0,
       "ctr": 0,
-      "position": 29.22
+      "position": 31.92
     },
     {
       "path": "/amazon-competitor-keyword.html",
@@ -595,7 +595,7 @@
       "impressions": 27,
       "clicks": 0,
       "ctr": 0,
-      "position": 32.85
+      "position": 34.11
     },
     {
       "path": "/amazon-counterfeit.html",
@@ -622,10 +622,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0,
-      "impressions": 2,
+      "impressions": 3,
       "clicks": 0,
       "ctr": 0,
-      "position": 5
+      "position": 6
     },
     {
       "path": "/amazon-cross-border.html",
@@ -757,10 +757,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0,
-      "impressions": 64,
+      "impressions": 70,
       "clicks": 0,
       "ctr": 0,
-      "position": 13.48
+      "position": 13.34
     },
     {
       "path": "/amazon-fulfillment-center.html",
@@ -817,10 +817,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0.0,
-      "impressions": 10,
+      "impressions": 16,
       "clicks": 0,
       "ctr": 0,
-      "position": 6.4
+      "position": 7.44
     },
     {
       "path": "/amazon-hijacker-protection.html",
@@ -899,9 +899,9 @@
     },
     {
       "path": "/amazon-inventory-replenishment.html",
-      "pv": 3,
-      "sessions": 3,
-      "users": 3,
+      "pv": 2,
+      "sessions": 2,
+      "users": 2,
       "copies": 0,
       "cta": 0,
       "copies_jp": 0,
@@ -955,7 +955,7 @@
       "impressions": 52,
       "clicks": 0,
       "ctr": 0,
-      "position": 10.13
+      "position": 10.38
     },
     {
       "path": "/amazon-keyword-backend.html",
@@ -997,10 +997,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0.0,
-      "impressions": 56,
+      "impressions": 53,
       "clicks": 0,
       "ctr": 0,
-      "position": 13.88
+      "position": 13.66
     },
     {
       "path": "/amazon-lightning-deals.html",
@@ -1027,10 +1027,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0.0,
-      "impressions": 31,
+      "impressions": 35,
       "clicks": 0,
       "ctr": 0,
-      "position": 67.97
+      "position": 67.74
     },
     {
       "path": "/amazon-listing-quality-score.html",
@@ -1117,31 +1117,16 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0.0,
-      "impressions": 9,
+      "impressions": 10,
       "clicks": 0,
       "ctr": 0,
-      "position": 8.78
+      "position": 9
     },
     {
       "path": "/amazon-negative-keywords.html",
       "pv": 7,
       "sessions": 7,
       "users": 7,
-      "copies": 0,
-      "cta": 0,
-      "copies_jp": 0,
-      "cta_jp": 0,
-      "cvr": 0.0,
-      "impressions": 0,
-      "clicks": 0,
-      "ctr": 0,
-      "position": 0
-    },
-    {
-      "path": "/amazon-new-arrival-ranking.html",
-      "pv": 1,
-      "sessions": 1,
-      "users": 1,
       "copies": 0,
       "cta": 0,
       "copies_jp": 0,
@@ -1222,10 +1207,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0.0,
-      "impressions": 61,
+      "impressions": 60,
       "clicks": 0,
       "ctr": 0,
-      "position": 71.82
+      "position": 72.3
     },
     {
       "path": "/amazon-ppc-auto-campaign.html",
@@ -1282,25 +1267,25 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0,
-      "impressions": 33,
+      "impressions": 34,
       "clicks": 0,
       "ctr": 0,
-      "position": 59.7
+      "position": 61.15
     },
     {
       "path": "/amazon-product-bundling.html",
-      "pv": 0,
-      "sessions": 0,
-      "users": 0,
+      "pv": 1,
+      "sessions": 1,
+      "users": 1,
       "copies": 0,
       "cta": 0,
       "copies_jp": 0,
       "cta_jp": 0,
-      "cvr": 0,
-      "impressions": 37,
+      "cvr": 0.0,
+      "impressions": 38,
       "clicks": 0,
       "ctr": 0,
-      "position": 33.65
+      "position": 34.21
     },
     {
       "path": "/amazon-product-compliance.html",
@@ -1357,10 +1342,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0.0,
-      "impressions": 3,
+      "impressions": 4,
       "clicks": 0,
       "ctr": 0,
-      "position": 42.33
+      "position": 34
     },
     {
       "path": "/amazon-rank-hijacking.html",
@@ -1462,10 +1447,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0.0,
-      "impressions": 22,
+      "impressions": 24,
       "clicks": 0,
       "ctr": 0,
-      "position": 12.82
+      "position": 11.83
     },
     {
       "path": "/amazon-sales-velocity.html",
@@ -1552,10 +1537,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0.0,
-      "impressions": 23,
+      "impressions": 22,
       "clicks": 2,
-      "ctr": 0.086957,
-      "position": 7
+      "ctr": 0.090909,
+      "position": 7.27
     },
     {
       "path": "/amazon-seller-central.html",
@@ -1633,6 +1618,21 @@
       "position": 7.5
     },
     {
+      "path": "/amazon-seller-wallet.html",
+      "pv": 1,
+      "sessions": 1,
+      "users": 1,
+      "copies": 0,
+      "cta": 0,
+      "copies_jp": 0,
+      "cta_jp": 0,
+      "cvr": 0.0,
+      "impressions": 0,
+      "clicks": 0,
+      "ctr": 0,
+      "position": 0
+    },
+    {
       "path": "/amazon-seo.html",
       "pv": 1,
       "sessions": 1,
@@ -1664,18 +1664,18 @@
     },
     {
       "path": "/amazon-sourcing.html",
-      "pv": 13,
-      "sessions": 13,
-      "users": 13,
+      "pv": 12,
+      "sessions": 12,
+      "users": 12,
       "copies": 0,
       "cta": 0,
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0.0,
-      "impressions": 91,
+      "impressions": 86,
       "clicks": 2,
-      "ctr": 0.021978,
-      "position": 26.49
+      "ctr": 0.023256,
+      "position": 26.66
     },
     {
       "path": "/amazon-sp-ads-optimization.html",
@@ -1732,10 +1732,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0.0,
-      "impressions": 110,
+      "impressions": 114,
       "clicks": 1,
-      "ctr": 0.009091,
-      "position": 22.22
+      "ctr": 0.008772,
+      "position": 22.19
     },
     {
       "path": "/amazon-subscribe-save.html",
@@ -1822,10 +1822,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0,
-      "impressions": 107,
+      "impressions": 94,
       "clicks": 0,
       "ctr": 0,
-      "position": 24.9
+      "position": 24.5
     },
     {
       "path": "/amazon-variation-listing.html",
@@ -1840,7 +1840,7 @@
       "impressions": 81,
       "clicks": 1,
       "ctr": 0.012346,
-      "position": 22.74
+      "position": 22.96
     },
     {
       "path": "/amazon-virtual-bundle.html",
@@ -1912,25 +1912,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0.0,
-      "impressions": 7,
+      "impressions": 6,
       "clicks": 0,
       "ctr": 0,
-      "position": 15.14
-    },
-    {
-      "path": "/export-hajimekata.html",
-      "pv": 1,
-      "sessions": 1,
-      "users": 1,
-      "copies": 0,
-      "cta": 0,
-      "copies_jp": 0,
-      "cta_jp": 0,
-      "cvr": 0.0,
-      "impressions": 0,
-      "clicks": 0,
-      "ctr": 0,
-      "position": 0
+      "position": 16.83
     },
     {
       "path": "/fba-hajimekata.html",
@@ -2017,10 +2002,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0.0,
-      "impressions": 1,
+      "impressions": 0,
       "clicks": 0,
       "ctr": 0,
-      "position": 14
+      "position": 0
     },
     {
       "path": "/getsuu.html",
@@ -2032,10 +2017,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0.0,
-      "impressions": 1,
+      "impressions": 0,
       "clicks": 0,
       "ctr": 0,
-      "position": 11
+      "position": 0
     },
     {
       "path": "/hyouban.html",
@@ -2050,7 +2035,7 @@
       "impressions": 11,
       "clicks": 0,
       "ctr": 0,
-      "position": 8.09
+      "position": 9.27
     },
     {
       "path": "/keyword-mining.html",
@@ -2077,10 +2062,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0.0,
-      "impressions": 45,
+      "impressions": 52,
       "clicks": 0,
       "ctr": 0,
-      "position": 10.76
+      "position": 10.33
     },
     {
       "path": "/kuchikomi.html",
@@ -2092,10 +2077,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0.0,
-      "impressions": 1,
+      "impressions": 2,
       "clicks": 0,
       "ctr": 0,
-      "position": 39
+      "position": 34.5
     },
     {
       "path": "/long-tail-keyword.html",
@@ -2152,10 +2137,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0,
-      "impressions": 30,
+      "impressions": 31,
       "clicks": 0,
       "ctr": 0,
-      "position": 10.73
+      "position": 11
     },
     {
       "path": "/niche-shohin.html",
@@ -2182,10 +2167,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0.0,
-      "impressions": 3,
+      "impressions": 2,
       "clicks": 0,
       "ctr": 0,
-      "position": 6.67
+      "position": 1
     },
     {
       "path": "/oa-research.html",
@@ -2245,7 +2230,7 @@
       "impressions": 16,
       "clicks": 0,
       "ctr": 0,
-      "position": 12.19
+      "position": 14.25
     },
     {
       "path": "/product-hunting.html",
@@ -2287,10 +2272,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0.0,
-      "impressions": 21,
+      "impressions": 22,
       "clicks": 1,
-      "ctr": 0.047619,
-      "position": 13.1
+      "ctr": 0.045455,
+      "position": 13.86
     },
     {
       "path": "/seller-tool-hikaku.html",
@@ -2362,10 +2347,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0.0,
-      "impressions": 4,
+      "impressions": 5,
       "clicks": 0,
       "ctr": 0,
-      "position": 28.75
+      "position": 31
     },
     {
       "path": "/uresuji.html",
@@ -2399,9 +2384,9 @@
     },
     {
       "path": "/vs-helium10.html",
-      "pv": 1,
-      "sessions": 1,
-      "users": 1,
+      "pv": 2,
+      "sessions": 2,
+      "users": 2,
       "copies": 0,
       "cta": 0,
       "copies_jp": 0,
@@ -2422,10 +2407,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0.0,
-      "impressions": 40,
+      "impressions": 37,
       "clicks": 0,
       "ctr": 0,
-      "position": 68.8
+      "position": 68.65
     },
     {
       "path": "/vs-keepa.html",
@@ -2452,10 +2437,10 @@
       "copies_jp": 0,
       "cta_jp": 0,
       "cvr": 0.0,
-      "impressions": 1,
+      "impressions": 0,
       "clicks": 0,
       "ctr": 0,
-      "position": 9
+      "position": 0
     }
   ]
 }
